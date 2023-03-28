@@ -122,5 +122,6 @@ _(Subject to change)_
 <!---
     - **[Tech Cup](https://github.com/ndm736/ME433_2023/wiki/Tech-Cup-2023), 3-5pm**  
     - **ASSIGNMENTS DUE ON GIT AND CANVAS BY 5PM**  
+--->
 
 **Git content and Canvas demo videos are due by Thursday, June 8, at 5pm.**  
