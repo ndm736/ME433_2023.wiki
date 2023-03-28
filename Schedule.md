@@ -62,7 +62,7 @@ _(Subject to change)_
     - **Due:**
         * [HW9 - Neopixel](https://github.com/ndm736/ME433_2023/wiki/HW9) 
     - **Assignment:**
-        * Pico W <!---[Neopixel](https://github.com/ndm736/ME433_2023/wiki/HW10)  --->
+        * Pico W <!--- [Neopixel](https://github.com/ndm736/ME433_2023/wiki/HW10)  --->
 
 11. **Thursday 5/4/2023**   
 
