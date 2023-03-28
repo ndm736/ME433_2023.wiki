@@ -20,17 +20,17 @@ _(Subject to change)_
     - **Due:**
         * [HW3 - UART to USB communication](https://github.com/ndm736/ME433_2023/wiki/HW3)
     - **Assignment:**
-        * [Design a PCB in Eagle](https://github.com/ndm736/ME433_2023/wiki/HW4)
+        * [Design a PCB in KiCad](https://github.com/ndm736/ME433_2023/wiki/HW4)
 
 4. **Tuesday 4/11/2023**
     - **Due:**
-        * [HW4 - Design a PCB in Eagle](https://github.com/ndm736/ME433_2023/wiki/HW4)
+        * [HW4 - Design a PCB in KiCad](https://github.com/ndm736/ME433_2023/wiki/HW4)
     - **Assignment:**
-        * Keep working on PCB design in Eagle
+        * Keep working on PCB design in KiCad
 
 5. **Thursday 4/13/2023** 
     - **Due:**
-        * Eagle files
+        * KiCad files and order
     - **Assignment:**
         * [Output analog waveforms using an SPI DAC](https://github.com/ndm736/ME433_2023/wiki/HW5)
 
@@ -61,12 +61,14 @@ _(Subject to change)_
 10. **Tuesday 5/2/2023**
     - **Due:**
         * [HW9 - Neopixel](https://github.com/ndm736/ME433_2023/wiki/HW9) 
+    - **Assignment:**
+        * Pico W <!---[Neopixel](https://github.com/ndm736/ME433_2023/wiki/HW10)  --->
 
 11. **Thursday 5/4/2023**   
 
 12. **Tuesday 5/9/2023**
-    - **Assignment:**
 <!---
+    - **Assignment:**
         * [HW10 - Raspberry Pi Pico](https://github.com/ndm736/ME433_2023/wiki/HW10) 
 --->
 
