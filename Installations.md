@@ -1,6 +1,6 @@
 We will be using the MPLAB X IDE and XC32 compiler to program the PIC32. We may also use some of the middleware libraries in MPLAB Harmony:
-* [MPLAB X IDE (v6.00)](https://www.microchip.com/mplab/mplab-x-ide) 
-* [MPLAB XC32/32++ Compiler (v4.00)](https://www.microchip.com/mplab/compilers) 
+* [MPLAB X IDE (v6.05)](https://www.microchip.com/mplab/mplab-x-ide) 
+* [MPLAB XC32 C-Compiler (v4.21)](https://www.microchip.com/mplab/compilers) 
 
 Make an account on [Github](https://github.com/), and install [Github Desktop](https://desktop.github.com/) (or feel free to use whatever git tool you prefer). You can choose a cool username, but keep it professional, the idea here is that you can show your work during a job interview, the code version of a design portfolio. Many firms ask applicants to show some example code or project during an interview, so now you'll have something to show.  
 
