@@ -14,7 +14,7 @@ Between the CP2102N and the PIC, connect the grounds, the CP2102N TXD pin to the
 Pins are already picked
 
 You get to choose the PIC TX and RX pins, but they don't appear on the pinout:  
-![PIC32 pinout](https://github.com/ndm736/ME433_2022/blob/main/img/pic32mx1xx_pins.png)  
+![PIC32 pinout](https://github.com/ndm736/ME433_2023/blob/main/img/pic32mx1xx_pins.png)  
 
 This is because the UART pins can be relocated in code, using RPx pin names. In the IO chapter of the family reference manual [(section 12)](https://ww1.microchip.com/downloads/en/DeviceDoc/60001120F.pdf), you'll find the following tables for setting a pin as an output:
 ![output table](https://github.com/ndm736/ME433_2023/blob/main/img/pic32mx_output_pin_table.PNG)  
