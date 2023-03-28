@@ -8,7 +8,7 @@ _(Subject to change)_
         * Join the ME433.Kitchen repo and [HW1 - enter your recipe](https://github.com/ndm736/ME433_2023/wiki/HW1)
     - **Assignment:**
         * Check your [installations](https://github.com/ndm736/ME433_2023/wiki/Installations)
-        * Build and program a [PIC circuit](https://github.com/ndm736/ME433_2023/wiki/HW2)
+        * Build and program a [PIC32 circuit](https://github.com/ndm736/ME433_2023/wiki/HW2)
 
 2. **Tuesday 4/4/2023** 
     - **Due:**
