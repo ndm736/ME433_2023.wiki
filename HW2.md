@@ -29,17 +29,21 @@ These are the minimum connections necessary to make the PIC work, but with no in
 Build the circuit as neatly as you can, we will use it all quarter. Power your board and make sure the 3.3V is still the correct value (no shorts). **Take a photo of your circuit diagram and a photo of your circuit**.
 
 ### Program the PIC32
-At some location on your computer, copy nu32utility.c from ![the bootloader folder](https://github.com/ndm736/ME433_2023/tree/main/template/bootloader). Use gcc to compile nu32utility.c to a program called nu32ultility.  
+At some location on your computer, copy nu32utility.c from [the bootloader folder](https://github.com/ndm736/ME433_2023/tree/main/template/bootloader). Use gcc to compile nu32utility.c to a program called nu32ultility.  
 
-Start a new project in the MPLABX IDE. By default the project is saved to a folder called MPLABXProjects, you should redirect it to the HW2 folder in your repo. Copy the [code template files](https://github.com/ndm736/ME433_2023/tree/main/template) template.c, nu32dip.h, nu32dip.c, and NU32DIPbootloaded.ld into the folder. In MPLABX, add the two c files to Source File, the h file to Header FIls, and the ld file to Linker Files.
+Start a new project in the MPLABX IDE. By default the project is saved to a folder called MPLABXProjects, you should redirect it to the HW2 folder in your repo. Copy the [code template files](https://github.com/ndm736/ME433_2023/tree/main/template) template.c, nu32dip.h, nu32dip.c, and NU32DIPbootloaded.ld into the folder. In MPLABX, add the two c files to Source Files, the h file to Header Files, and the ld file to Linker Files.  
+
+Find the name of your Adafruit UART Friend board (using Device Manager in Windows, ls /dev/tty.* in OSX and linux).   
 
 Edit the Properties of the project by right clicking on the project name. Under the Building section, check the "Execute this line after build" button, and add the command to call the nu32utility program, something like (path to nu32utility) (COM name) ${ImagePath}
 
-Compile and program the PIC by pressing the Build Main Program button (looks like a hammer). This will compile the code and run the utility to program the board, if it is in bootloader mode.  
+Compile and program the PIC by pressing the Build Main Program button (looks like a hammer). This will compile the code and run the utility to program the board, if it is in bootloader mode. To put the board in bootloader mode, press and hold the RESET button, press and hold the USER button, let go of the RESET button, then let go of the USER button. The green LED blinks in bootloader mode.  
 
 When the PIC programs successfully, the template code does the following:
 * initializes A4 as input, and B4 and B5 as output
 * in the infinite loop, wait until a newline is received from the computer, print it back, and if the USER button is not pressed, blink the LEDs 5 times over 2.5 seconds   
+
+On Windows, use putty, and on OSX and linux, use screen to communicate with the PIC.  
 
 Edit the code to receive two numbers from the user over the serial port, the number of times to blink and how long each blink period should be.  
 
