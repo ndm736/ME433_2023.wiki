@@ -1,17 +1,18 @@
-NOT READY YET
+_Probably missing some details, especially if you did not take ME333_
 
-There are three parts to this assignment. First, build and test the 3.3V regulator circuit. Second, build the minimum necessary connections for the PIC32MX170F256B with serial bootloader. Third, write a short program to test the PIC circuit. Each section has **deliverables in bold**, these are the things that you need to turn in, sometimes with demo videos to record. Make a folder in your ME433 repo called HW2 and place all of the deliverables in it. On Canvas, submit a link to your HW2 folder, and any demo videos _(don't put the videos in your repo, just code and images)_.
+There are three parts to this assignment. First, build and test the 3.3V regulator circuit. Second, build the minimum necessary connections for the PIC32MX170F256B with serial bootloader. Third, write a short program to test the PIC circuit. Each section has **deliverables in bold**: these are the things that you need to turn in, sometimes with demo videos to record. Make a folder in your ME433 repo called HW2 and place all of the deliverables in it. On Canvas, submit a link to your HW2 folder, and any demo videos _(don't put the videos in your repo, just code and images)_.
 
 ### Build and test the 3.3V regulator
 [Old video on making 3.3V](https://youtu.be/s3L-WF0dwgs)
 
-Using the Adafruit Friend
- check that you have 5V between the 5V and GND pins. Use 5V as the input to the -regulator-, and see if you get 3.3V out. Add a red LED in series with a 330 ohm resistor to the 3.3V output voltage, and check the voltage again (the LED should be on!). We'll use 3.3V and ground a lot, so make the rails on your breadboard 3.3V and ground according to the color code on the breadboard.
+We are using the [AP7381](https://www.diodes.com/assets/Datasheets/products_inactive_data/AP7381.pdf) 3.3V regulator to take 5V from a USB cable and power our board with a regulated 3.3V, up to 150mA.  
 
-You can use a multimeter, oscilloscope, or nScope to verify the voltages. Note that an oscilloscope or nScope need to have common ground with the circuit to get correct readings, so be sure to attach the ground from your circuit to the oscilloscope or nScope ground.
+Using the Adafruit Friend CP2102N (or equivalent), check that you have 5V between the 5V and GND pins. Use 5V as the input to the regulator, with a 1uF capacitor from 5V to GND and a 2uF capacitor (or two 1uF capacitors in parallel) from 3.3V to GND, and see if you get 3.3V out. Add a red LED in series with a 330 ohm resistor to the 3.3V output voltage, and check the voltage again (the LED should be on!). We'll use 3.3V and ground a lot, so make the rails on your breadboard 3.3V and ground according to the color code on the breadboard.
+
+You can use a multimeter, oscilloscope, or nScope to verify the voltages. Note that an oscilloscope or nScope need to have common ground with the circuit to get correct readings, so be sure to attach the ground from your circuit to the oscilloscope or nScope ground. If you are using a scope, take the capacitors out temporarily and look at the AC noise on the output. Can you see the regulator turning on and off?  
 
 ### Build the PIC32 circuit
-[Old video on the minimum required PIC32 circuit](https://youtu.be/4iFpqqRoA2E) (note we're not using the external oscillator this year)
+[Old video on the minimum required PIC32 circuit](https://youtu.be/4iFpqqRoA2E) (note we're not using the external oscillator or programmer this year)
 
 As you should always do, first draw a circuit diagram of the voltage regulator and [PIC32MX170F256B](https://ww1.microchip.com/downloads/aemDocuments/documents/MCU32/ProductDocuments/DataSheets/PIC32MX1XX2XX283644-PIN_Datasheet_DS60001168L.pdf). This is a big circuit. [This image](https://github.com/ndm736/ME433_2023/blob/main/img/pic32mx1xx_pins.png) is a useful cheat sheet.
 ![](https://github.com/ndm736/ME433_2023/blob/main/img/pic32mx1xx_pins.png)
@@ -22,6 +23,8 @@ These are the minimum connections necessary to make the PIC work, but with no in
 * Connect pin B4 to a green LED to a 330 ohm resistor to GND.
 * Connect pin B5 to a yellow LED to a 330 ohm resistor to GND.
 * Connect pin A4 to a 10k pull-up resistor and a pushbutton to GND.
+* Connect pin A2 to the Friend TX pin
+* Connect pin B3 to the Friend RX pin
 
 Build the circuit as neatly as you can, we will use it all quarter. Power your board and make sure the 3.3V is still the correct value (no shorts). **Take a photo of your circuit diagram and a photo of your circuit**.
 
