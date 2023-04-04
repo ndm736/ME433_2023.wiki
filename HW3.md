@@ -34,7 +34,7 @@ Use the NU32DIP UART functions
 
 8 bit unsigned chars are sent over the UART pins using ASCII representation:  
 
-![ASCII table](https://github.com/ndm736/ME433_2023/blob/main/uart/ASCII-Table-wide.svg)  
+![ASCII table](https://github.com/ndm736/ME433_2023/blob/main/img/ascii.png)  
 
 Use the stdio library to generate character arrays using sprintf() or decode arrays using sscanf().
 
