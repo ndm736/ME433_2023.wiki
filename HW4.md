@@ -35,7 +35,7 @@ Here is my circuit diagram:
 ![PIC32MX 2023 circuit diagram](https://github.com/ndm736/ME433_2023/blob/main/img/pic32_kicad_sch.PNG)  
 
 Here is my board layout:  
-![PIC32MX 2022 board layout](https://github.com/ndm736/ME433_2023/blob/main/img/pic32_kicad_pcb.PNG)  
+![PIC32MX 2023 board layout](https://github.com/ndm736/ME433_2023/blob/main/img/pic32_kicad_pcb.PNG)  
 
 Follow along with the following videos to make your library, schematic, and board layout:  
 
