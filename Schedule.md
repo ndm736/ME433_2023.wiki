@@ -30,7 +30,7 @@ _(Subject to change)_
 
 5. **Thursday 4/13/2023** 
     - **Due:**
-        * KiCad files and order
+        * KiCad design
     - **Assignment:**
         * [Output analog waveforms using an SPI DAC](https://github.com/ndm736/ME433_2023/wiki/HW5)
 
