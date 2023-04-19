@@ -56,34 +56,40 @@ _(Subject to change)_
     - **Due:**
         * [H8 - I2C OLED display](https://github.com/ndm736/ME433_2023/wiki/HW8)
     - **Assignment:**
-        * [Neopixel](https://github.com/ndm736/ME433_2023/wiki/HW9)  
+        * [DSP](https://github.com/ndm736/ME433_2023/wiki/HW9)  
 
 10. **Tuesday 5/2/2023**
     - **Due:**
-        * [HW9 - Neopixel](https://github.com/ndm736/ME433_2023/wiki/HW9) 
+        * [HW9 - DSP](https://github.com/ndm736/ME433_2023/wiki/HW9) 
     - **Assignment:**
-        * Pico W 
+        * [Neopixel](https://github.com/ndm736/ME433_2023/wiki/HW10) 
 
 11. **Thursday 5/4/2023**   
+    - **Due:**
+        * [HW10 - Neopixel](https://github.com/ndm736/ME433_2023/wiki/HW10) 
+    - **Assignment:**
+        * [Raspberry Pi Pico W](https://github.com/ndm736/ME433_2023/wiki/HW11)  
 
 12. **Tuesday 5/9/2023**
 <!---
+    - **Due:**
+        * [HW11 - Raspberry Pi Pico W](https://github.com/ndm736/ME433_2023/wiki/HW11) 
     - **Assignment:**
-        * [HW10 - Raspberry Pi Pico](https://github.com/ndm736/ME433_2023/wiki/HW10) 
+        * [Raspberry Pi Pico W](https://github.com/ndm736/ME433_2023/wiki/HW12)  
 --->
 
 13. **Thursday 5/11/2023** 
 <!---
     - **Due:**
-        * [HW10 - Raspberry Pi Pico](https://github.com/ndm736/ME433_2023/wiki/HW10) 
+        * [HW12 - Raspberry Pi Pico](https://github.com/ndm736/ME433_2023/wiki/HW12) 
     - **Assignment:**
-        * [Pico reads a camera](https://github.com/ndm736/ME433_2023/wiki/HW11)
+        * [Pico reads a camera](https://github.com/ndm736/ME433_2023/wiki/HW13)
 --->
 
 14. **Tuesday 5/16/2023** 
 <!---
     - **Due:**
-        * [HW11 - Pico reads a camera](https://github.com/ndm736/ME433_2023/wiki/HW11)
+        * [HW13 - Pico reads a camera](https://github.com/ndm736/ME433_2023/wiki/HW13)
 --->
 
 15. **Thursday 5/18/2022** 
