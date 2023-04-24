@@ -19,9 +19,9 @@ There are many tools available to simulate digital filters, to allow you to see 
 
 Make a folder called HW9 in your repo and place the following **deliverables** in it as you go.
 
-1. Download the sample data sets sigA.csv, sigB.csv, sigC.csv, and sigD.csv. A CSV file contains columns of data separated by commas and newlines. It is not a very efficient way to store data, but it is easy to view and manipulate. Look at this sample code and practice getting data out of the CSVs and into lists in Python.
+1. Download the [sample data](https://github.com/ndm736/ME433_2023/tree/main/dsp) sets sigA.csv, sigB.csv, sigC.csv, and sigD.csv. A CSV file contains columns of data separated by commas and newlines. It is not a very efficient way to store data, but it is easy to view and manipulate. Look at this sample code and practice getting data out of the CSVs and into lists in Python.
 
-2. Practice plotting the data in Python using MATPLOTLIB. This sample code shows some examples. Be sure to always give your axes labels and the plot a title.
+2. Practice plotting the data in Python using MATPLOTLIB. This [sample code](https://github.com/ndm736/ME433_2023/tree/main/dsp) shows some examples. Be sure to always give your axes labels and the plot a title.
 
 3. The data is collected at a regular rate called the sample rate. We will need to know this value later, so figure out how to calculate it from the data. The first column in these files is time, the second is the value. Hint: sample rate = number of data points / total time of samples. Python has a useful ability here, the [-1] index of a list is the last value in the list.
 
