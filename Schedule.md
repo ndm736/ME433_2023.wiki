@@ -68,68 +68,54 @@ _(Subject to change)_
     - **Due:**
         * [HW10 - Neopixel](https://github.com/ndm736/ME433_2023/wiki/HW10) 
     - **Assignment:**
-        * [Raspberry Pi Pico W](https://github.com/ndm736/ME433_2023/wiki/HW11)  
+        * Catch up day, office hours all class time  
 
 12. **Tuesday 5/9/2023**
-<!---
+    - **Assignment:**
+        * [Raspberry Pi Pico W](https://github.com/ndm736/ME433_2023/wiki/HW11) 
+
+13. **Thursday 5/11/2023** 
     - **Due:**
         * [HW11 - Raspberry Pi Pico W](https://github.com/ndm736/ME433_2023/wiki/HW11) 
     - **Assignment:**
-        * [Raspberry Pi Pico W](https://github.com/ndm736/ME433_2023/wiki/HW12)  
---->
-
-13. **Thursday 5/11/2023** 
-<!---
-    - **Due:**
-        * [HW12 - Raspberry Pi Pico](https://github.com/ndm736/ME433_2023/wiki/HW12) 
-    - **Assignment:**
-        * [Pico reads a camera](https://github.com/ndm736/ME433_2023/wiki/HW13)
---->
+        * Catch up day, office hours all class time 
 
 14. **Tuesday 5/16/2023** 
-<!---
-    - **Due:**
-        * [HW13 - Pico reads a camera](https://github.com/ndm736/ME433_2023/wiki/HW13)
---->
+    - **Assignment:**
+        * [M4](https://github.com/ndm736/ME433_2023/wiki/HW12)
 
 15. **Thursday 5/18/2022** 
+    - **Due:**
+        * [HW12 - M4](https://github.com/ndm736/ME433_2023/wiki/HW12)  
+    - **Assignment:**
+        * [M4 reads a camera](https://github.com/ndm736/ME433_2023/wiki/HW13)
 
 16. **Tuesday 5/23/2023** 
-<!---
-    - **Lecture:**
-        * CAD and design for the laser cutter
+    - **Due:**
+        * [HW13 - M4 reads a camera](https://github.com/ndm736/ME433_2023/wiki/HW13)
     - **Assignment:**
-        * [HW12 - Tech Cup 2023](https://github.com/ndm736/ME433_2023/wiki/Tech-Cup-2022)
---->
+        * [CAD for laser cutting and 3d printing](https://github.com/ndm736/ME433_2023/wiki/HW14)
 
 17. **Thursday 5/25/2023** 
-<!---
-    - **Lecture:**
-        * PWM, Motor control, Bluetooth, communication between microcontrollers  
+    - **Due:**
+        * [HW14 - CAD](https://github.com/ndm736/ME433_2023/wiki/HW14)  
     - **Assignment:**
-        * [HW12 - Tech Cup 2023](https://github.com/ndm736/ME433_2023/wiki/Tech-Cup-2023)
---->
+        * [Motor Control](https://github.com/ndm736/ME433_2023/wiki/HW15)
 
 18. **Tuesday 5/30/2023**
-<!---
-    - **Lecture:**
-        * Soldering and 3d printing
+    - **Due:**
+        * [HW15 - Motor Control](https://github.com/ndm736/ME433_2023/wiki/HW15)
     - **Assignment:**
-        * [HW12 - Tech Cup 2023](https://github.com/ndm736/ME433_2023/wiki/Tech-Cup-2023)
---->
+        * [HW16 - Tech Cup 2023](https://github.com/ndm736/ME433_2023/wiki/Tech-Cup-2023)
 
 19. **Thursday 6/1/2023** 
-<!---
     - **Lecture:**
-        * Work on Tech Cup
+        * Wrap it all up
     - **Assignment:**
-        * [HW12 - Tech Cup 2023](https://github.com/ndm736/ME433_2023/wiki/Tech-Cup-2023)
---->
+        * [HW16 - Tech Cup 2023](https://github.com/ndm736/ME433_2023/wiki/Tech-Cup-2023)
 
 20. **Thursday 6/8/2023**  
-<!---
     - **[Tech Cup](https://github.com/ndm736/ME433_2023/wiki/Tech-Cup-2023), 3-5pm**  
     - **ASSIGNMENTS DUE ON GIT AND CANVAS BY 5PM**  
---->
 
 **Git content and Canvas demo videos are due by Thursday, June 8, at 5pm.**  
