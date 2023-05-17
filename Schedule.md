@@ -106,7 +106,7 @@ _(Subject to change)_
     - **Due:**
         * [HW15 - Pico camera](https://github.com/ndm736/ME433_2023/wiki/HW15)
     - **Assignment:**
-        * [HW16 - Tech Cup 2023](https://github.com/ndm736/ME433_2023/wiki/HW16)
+        * [Tech Cup 2023](https://github.com/ndm736/ME433_2023/wiki/HW16)
 
 19. **Thursday 6/1/2023** 
     - **Lecture:**
