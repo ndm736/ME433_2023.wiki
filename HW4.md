@@ -35,7 +35,13 @@ Here is my circuit diagram:
 ![PIC32MX 2023 circuit diagram](https://github.com/ndm736/ME433_2023/blob/main/img/pic32_kicad_sch.PNG)  
 
 Here is my board layout:  
-![PIC32MX 2023 board layout](https://github.com/ndm736/ME433_2023/blob/main/img/pic32_kicad_pcb.PNG)  
+![PIC32MX 2023 board layout](https://github.com/ndm736/ME433_2023/blob/main/img/ME433_PIC_PCB.PNG)    
+
+The board will plug into a hat that contains an h-bridge and breadboarding space:  
+![](https://github.com/ndm736/ME433_2023/blob/main/img/PicHat23.png)  
+
+And another board will hold a camera and TFT LCD, attached by 4 wires:  
+![](https://github.com/ndm736/ME433_2023/blob/main/img/PicoW_camera.png)
 
 Follow along with the following videos to make your library, schematic, and board layout:  
 
