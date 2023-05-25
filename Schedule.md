@@ -94,10 +94,11 @@ _(Subject to change)_
 
 17. **Thursday 5/25/2023**  
     - **Assignment:**
-        * [HW15 - Pico Camera](https://github.com/ndm736/ME433_2023/wiki/HW15)
+        * [HW16 - Tech Cup 2023](https://github.com/ndm736/ME433_2023/wiki/HW16)
 
 18. **Tuesday 5/30/2023**
     - **Assignment:**
+        * [HW15 - Pico Camera](https://github.com/ndm736/ME433_2023/wiki/HW15)
         * [HW16 - Tech Cup 2023](https://github.com/ndm736/ME433_2023/wiki/HW16)
 
 19. **Thursday 6/1/2023** 
